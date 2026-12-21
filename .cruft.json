@@ -1,6 +1,6 @@
 {
   "template": "git@github.com:ecmwf/dss-cookiecutter-pypackage.git",
-  "commit": "af4a1f03cafe6052035e88fdace53578f8bb160f",
+  "commit": "b8ab2f1ff87c0391879ca82fc9739e9624dbefa9",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -13,7 +13,7 @@
       "pypi": true,
       "gh_pages": true,
       "_template": "git@github.com:ecmwf/dss-cookiecutter-pypackage.git",
-      "_commit": "af4a1f03cafe6052035e88fdace53578f8bb160f"
+      "_commit": "b8ab2f1ff87c0391879ca82fc9739e9624dbefa9"
     }
   },
   "directory": null
